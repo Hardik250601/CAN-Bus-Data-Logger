@@ -44,7 +44,7 @@ Opening and analysing recorded traces works without a data logger.
 ## Download
 
 Get `CAN.Bus.Data.Logger.exe` from the
-[Releases](https://github.com/Hardik250601/PCAN-Trace-Recorder/releases) page and double-click it.
+[Releases](https://github.com/Hardik250601/CAN-Bus-Data-Logger/releases) page and double-click it.
 Python is not needed. Windows may show a warning, because the file is not signed.
 
 ## Start the tool with Python
