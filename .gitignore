@@ -1,0 +1,11 @@
+# Built files
+build/
+dist/
+__pycache__/
+
+# Personal settings and machine data: this repository is public
+settings.json
+.claude/
+*.trc
+*.sym
+*.pdf

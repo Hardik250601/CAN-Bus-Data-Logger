@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 1160" width="100%" font-family="Segoe UI, Arial, sans-serif" fill="#223"><rect width="1700" height="1160" fill="#fff"/><text x="40" y="48" text-anchor="start" font-size="25" fill="#223" font-weight="700">Wireless CAN logger: wiring for 12 V and 24 V machines, with battery</text>
+<text x="40" y="74" text-anchor="start" font-size="15" fill="#445" font-weight="400">Follow the names printed on your boards. The pin order in this drawing is not the real pin order.</text>
+<polyline points="180,160 760,160" fill="none" stroke="#c62828" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="180,320 760,320" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="540,160 540,320" fill="none" stroke="#c62828" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="660,160 660,320" fill="none" stroke="#c62828" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="540,240 540,320" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="660,240 660,320" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="940,320 992,320" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<path d="M992 320 A8 8 0 0 1 1008 320" fill="none" stroke="#222" stroke-width="4"/>
+<polyline points="1008,320 1240,320" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="940,160 1240,160" fill="none" stroke="#e67e00" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1000,160 1000,520 920,520" fill="none" stroke="#e67e00" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="866,520 800,520" fill="none" stroke="#e67e00" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1380,360 1380,430 1000,430" fill="none" stroke="#e67e00" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1310,360 1310,392 1200,392 1200,320" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1440,160 1520,160" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1440,320 1520,320" fill="none" stroke="#c62828" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1475,320 1475,440" fill="none" stroke="#c62828" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1475,486 1475,570" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1475,616 1475,650" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1475,530 1400,530 1400,866 700,866 700,830" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1475,530 1560,530 1560,566" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1560,580 1560,630 1475,630" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="940,320 960,320 960,480 800,480" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="470,500 600,500" fill="none" stroke="#d81b60" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="470,540 600,540" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="470,580 600,580" fill="none" stroke="#1565c0" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="470,620 600,620" fill="none" stroke="#6a1b9a" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="180,600 330,600" fill="none" stroke="#b8860b" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="180,640 330,640" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="800,600 1040,600" fill="none" stroke="#d81b60" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="800,640 1040,640" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="800,680 1040,680" fill="none" stroke="#1565c0" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="800,720 1040,720" fill="none" stroke="#6a1b9a" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="800,760 1040,760" fill="none" stroke="#00838f" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="800,800 1040,800" fill="none" stroke="#795548" stroke-width="4" stroke-linejoin="round"/>
+<rect x="40" y="110" width="140" height="700" rx="10" fill="#f3f6fa" stroke="#334" stroke-width="2"/>
+<text x="110.0" y="138" text-anchor="middle" font-weight="700" font-size="17">MACHINE</text>
+<text x="110.0" y="245" text-anchor="middle" font-size="16" fill="#445">12 V or 24 V</text>
+<circle cx="180" cy="160" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="168" y="165" text-anchor="end" font-size="15" font-weight="600">+ supply</text>
+<circle cx="180" cy="320" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="168" y="325" text-anchor="end" font-size="15" font-weight="600">Ground</text>
+<circle cx="180" cy="600" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="168" y="605" text-anchor="end" font-size="15" font-weight="600">CAN H</text>
+<circle cx="180" cy="640" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="168" y="645" text-anchor="end" font-size="15" font-weight="600">CAN L</text>
+<rect x="225" y="143" width="80" height="34" rx="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="265" y="165" text-anchor="middle" font-size="14" fill="#223" font-weight="700">1 A</text>
+<text x="265" y="132" text-anchor="middle" font-size="14" fill="#223" font-weight="700">Fuse</text>
+<text x="265" y="198" text-anchor="middle" font-size="14" fill="#223" font-weight="400">close to supply</text>
+<rect x="365" y="136" width="90" height="48" fill="#fff"/><line x1="365" y1="160" x2="455" y2="160" stroke="#c62828" stroke-width="4"/><path d="M390 140 L390 180 L426 160 Z" fill="#334"/><line x1="428" y1="138" x2="428" y2="182" stroke="#334" stroke-width="5"/>
+<text x="410" y="126" text-anchor="middle" font-size="14" fill="#223" font-weight="700">Schottky SS310</text>
+<text x="410" y="203" text-anchor="middle" font-size="14" fill="#223" font-weight="400">stripe towards converter</text>
+<rect x="522" y="212" width="36" height="56" fill="#fff"/><line x1="540" y1="205" x2="540" y2="222" stroke="#c62828" stroke-width="4"/><path d="M522 258 L558 258 L540 226 Z" fill="#334"/><path d="M518 230 L522 224 L558 224 L562 218" fill="none" stroke="#334" stroke-width="5"/><line x1="540" y1="258" x2="540" y2="275" stroke="#222" stroke-width="4"/>
+<text x="510" y="234" text-anchor="end" font-size="14" fill="#223" font-weight="700">TVS SMBJ33A</text>
+<text x="510" y="253" text-anchor="end" font-size="14" fill="#223" font-weight="400">stripe to +</text>
+<rect x="638" y="228" width="44" height="22" fill="#fff"/><line x1="638" y1="230" x2="682" y2="230" stroke="#334" stroke-width="5"/><line x1="638" y1="248" x2="682" y2="248" stroke="#334" stroke-width="5"/>
+<text x="628" y="225" text-anchor="middle" font-size="20" fill="#223" font-weight="700">+</text>
+<text x="690" y="215" text-anchor="start" font-size="13" fill="#223" font-weight="700">47-100 µF</text>
+<text x="690" y="272" text-anchor="start" font-size="13" fill="#223" font-weight="400">100 V</text>
+<circle cx="540" cy="160" r="6" fill="#c62828"/>
+<circle cx="540" cy="320" r="6" fill="#222"/>
+<circle cx="660" cy="160" r="6" fill="#c62828"/>
+<circle cx="660" cy="320" r="6" fill="#222"/>
+<rect x="760" y="110" width="180" height="250" rx="10" fill="#fff4e5" stroke="#334" stroke-width="2"/>
+<text x="850.0" y="218" text-anchor="middle" font-weight="700" font-size="17">LM2596HV</text>
+<text x="850.0" y="238" text-anchor="middle" font-size="14" fill="#445">step-down module</text>
+<text x="850.0" y="256" text-anchor="middle" font-size="14" fill="#445">input up to 60 V</text>
+<text x="850.0" y="274" text-anchor="middle" font-size="14" fill="#445">set output to 5.2 V</text>
+<circle cx="760" cy="160" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="772" y="165" text-anchor="start" font-size="15" font-weight="600">IN+</text>
+<circle cx="760" cy="320" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="772" y="325" text-anchor="start" font-size="15" font-weight="600">IN-</text>
+<circle cx="940" cy="160" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="928" y="165" text-anchor="end" font-size="15" font-weight="600">OUT+</text>
+<circle cx="940" cy="320" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="928" y="325" text-anchor="end" font-size="15" font-weight="600">OUT-</text>
+<rect x="330" y="440" width="140" height="270" rx="10" fill="#eaf4ff" stroke="#334" stroke-width="2"/>
+<text x="400.0" y="468" text-anchor="middle" font-weight="700" font-size="17">SN65HVD230</text>
+<text x="400" y="730" text-anchor="middle" font-size="14" fill="#223" font-weight="400">CAN transceiver, 3.3 V</text>
+<circle cx="470" cy="500" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="458" y="505" text-anchor="end" font-size="15" font-weight="600">3V3</text>
+<circle cx="470" cy="540" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="458" y="545" text-anchor="end" font-size="15" font-weight="600">GND</text>
+<circle cx="470" cy="580" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="458" y="585" text-anchor="end" font-size="15" font-weight="600">CTX / D</text>
+<circle cx="470" cy="620" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="458" y="625" text-anchor="end" font-size="15" font-weight="600">CRX / R</text>
+<g transform="translate(0,0)">
+<circle cx="330" cy="600" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="342" y="605" text-anchor="start" font-size="15" font-weight="600">H</text>
+<circle cx="330" cy="640" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="342" y="645" text-anchor="start" font-size="15" font-weight="600">L</text>
+</g>
+<text x="255" y="588" text-anchor="middle" font-size="14" fill="#223" font-weight="400">twisted pair</text>
+<text x="400" y="680" text-anchor="middle" font-size="13" fill="#223" font-weight="400">120 Ω: see note 1</text>
+<rect x="600" y="420" width="200" height="410" rx="10" fill="#eafaf0" stroke="#334" stroke-width="2"/>
+<text x="700.0" y="448" text-anchor="middle" font-weight="700" font-size="17">ESP32-C3 SuperMini</text>
+<circle cx="600" cy="500" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="612" y="505" text-anchor="start" font-size="15" font-weight="600">3V3 *</text>
+<circle cx="600" cy="540" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="612" y="545" text-anchor="start" font-size="15" font-weight="600">GND *</text>
+<circle cx="600" cy="580" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="612" y="585" text-anchor="start" font-size="15" font-weight="600">GPIO4</text>
+<circle cx="600" cy="620" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="612" y="625" text-anchor="start" font-size="15" font-weight="600">GPIO5</text>
+<circle cx="800" cy="480" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="788" y="485" text-anchor="end" font-size="15" font-weight="600">GND *</text>
+<circle cx="800" cy="520" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="788" y="525" text-anchor="end" font-size="15" font-weight="600">5V</text>
+<circle cx="800" cy="600" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="788" y="605" text-anchor="end" font-size="15" font-weight="600">3V3 *</text>
+<circle cx="800" cy="640" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="788" y="645" text-anchor="end" font-size="15" font-weight="600">GND *</text>
+<circle cx="800" cy="680" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="788" y="685" text-anchor="end" font-size="15" font-weight="600">GPIO6</text>
+<circle cx="800" cy="720" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="788" y="725" text-anchor="end" font-size="15" font-weight="600">GPIO7</text>
+<circle cx="800" cy="760" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="788" y="765" text-anchor="end" font-size="15" font-weight="600">GPIO10</text>
+<circle cx="800" cy="800" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="788" y="805" text-anchor="end" font-size="15" font-weight="600">GPIO3</text>
+<text x="612" y="760" text-anchor="start" font-size="13" fill="#223" font-weight="400">* same pin on</text>
+<text x="612" y="777" text-anchor="start" font-size="13" fill="#223" font-weight="400">the board</text>
+<rect x="1040" y="550" width="190" height="280" rx="10" fill="#f6edff" stroke="#334" stroke-width="2"/>
+<text x="1135.0" y="580" text-anchor="middle" font-weight="700" font-size="17">microSD module</text>
+<circle cx="1040" cy="600" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="1052" y="605" text-anchor="start" font-size="15" font-weight="600">3V3</text>
+<circle cx="1040" cy="640" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="1052" y="645" text-anchor="start" font-size="15" font-weight="600">GND</text>
+<circle cx="1040" cy="680" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="1052" y="685" text-anchor="start" font-size="15" font-weight="600">SCK / CLK</text>
+<circle cx="1040" cy="720" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="1052" y="725" text-anchor="start" font-size="15" font-weight="600">MOSI / DI</text>
+<circle cx="1040" cy="760" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="1052" y="765" text-anchor="start" font-size="15" font-weight="600">MISO / DO</text>
+<circle cx="1040" cy="800" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="1052" y="805" text-anchor="start" font-size="15" font-weight="600">CS</text>
+<text x="1135" y="850" text-anchor="middle" font-size="14" fill="#223" font-weight="400">3.3 V type, card FAT32</text>
+<rect x="960" y="612" width="20" height="16" fill="#fff"/><line x1="970" y1="600" x2="970" y2="614" stroke="#d81b60" stroke-width="3"/><line x1="970" y1="626" x2="970" y2="640" stroke="#222" stroke-width="3"/><line x1="954" y1="615" x2="986" y2="615" stroke="#334" stroke-width="4"/><line x1="954" y1="625" x2="986" y2="625" stroke="#334" stroke-width="4"/>
+<circle cx="970" cy="600" r="6" fill="#d81b60"/>
+<circle cx="970" cy="640" r="6" fill="#222"/>
+<text x="970" y="586" text-anchor="middle" font-size="13" fill="#223" font-weight="700">47-100 µF, + to 3V3</text>
+<circle cx="1000" cy="160" r="6" fill="#e67e00"/>
+<circle cx="1000" cy="430" r="6" fill="#e67e00"/>
+<circle cx="960" cy="320" r="6" fill="#222"/>
+<circle cx="1200" cy="320" r="6" fill="#222"/>
+<path d="M980 218 L1020 218 L1000 252 Z" fill="#334"/><line x1="979" y1="254" x2="1021" y2="254" stroke="#334" stroke-width="5"/>
+<text x="1030" y="232" text-anchor="start" font-size="14" fill="#223" font-weight="700">Diode 1: 1N5819</text>
+<text x="1030" y="250" text-anchor="start" font-size="14" fill="#223" font-weight="400">stripe down, to the switch</text>
+<path d="M1132 410 L1132 450 L1098 430 Z" fill="#334"/><line x1="1096" y1="409" x2="1096" y2="451" stroke="#334" stroke-width="5"/>
+<text x="1114" y="474" text-anchor="middle" font-size="14" fill="#223" font-weight="700">Diode 2: 1N5819</text>
+<text x="1114" y="492" text-anchor="middle" font-size="14" fill="#223" font-weight="400">stripe left, to the switch</text>
+<circle cx="920" cy="520" r="5" fill="#fff" stroke="#334" stroke-width="3"/><circle cx="866" cy="520" r="5" fill="#fff" stroke="#334" stroke-width="3"/><line x1="915" y1="518" x2="870" y2="498" stroke="#334" stroke-width="4"/>
+<text x="893" y="546" text-anchor="middle" font-size="14" fill="#223" font-weight="700">On/off switch</text>
+<rect x="1240" y="110" width="200" height="250" rx="10" fill="#eef7e8" stroke="#334" stroke-width="2"/>
+<text x="1340" y="212" text-anchor="middle" font-size="17" fill="#223" font-weight="700">HW-357</text>
+<text x="1340" y="232" text-anchor="middle" font-size="14" fill="#445" font-weight="400">battery charger</text>
+<text x="1340" y="250" text-anchor="middle" font-size="14" fill="#445" font-weight="400">and step-up</text>
+<text x="1340" y="268" text-anchor="middle" font-size="14" fill="#445" font-weight="400">set output to 4.7 V</text>
+<circle cx="1240" cy="160" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="1252" y="165" text-anchor="start" font-size="15" font-weight="600">IN+</text>
+<circle cx="1240" cy="320" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="1252" y="307" text-anchor="start" font-size="15" font-weight="600">IN-</text>
+<circle cx="1440" cy="160" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="1428" y="165" text-anchor="end" font-size="15" font-weight="600">BAT-</text>
+<circle cx="1440" cy="320" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="1428" y="307" text-anchor="end" font-size="15" font-weight="600">BAT+</text>
+<circle cx="1310" cy="360" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="1310" y="346" text-anchor="middle" font-size="15" font-weight="600">VOUT-</text>
+<circle cx="1380" cy="360" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="1380" y="346" text-anchor="middle" font-size="15" font-weight="600">VOUT+</text>
+<rect x="1520" y="110" width="140" height="250" rx="10" fill="#fdf0f0" stroke="#334" stroke-width="2"/>
+<text x="1590" y="212" text-anchor="middle" font-size="17" fill="#223" font-weight="700">18650</text>
+<text x="1590" y="232" text-anchor="middle" font-size="14" fill="#445" font-weight="400">3.7 V, in holder</text>
+<text x="1590" y="250" text-anchor="middle" font-size="14" fill="#445" font-weight="400">with protection</text>
+<text x="1590" y="268" text-anchor="middle" font-size="14" fill="#445" font-weight="400">circuit</text>
+<circle cx="1520" cy="160" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="1534" y="165" text-anchor="start" font-size="15" font-weight="600">-</text>
+<circle cx="1520" cy="320" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="1534" y="325" text-anchor="start" font-size="15" font-weight="600">+</text>
+<circle cx="1475" cy="320" r="6" fill="#c62828"/>
+<circle cx="1475" cy="530" r="6" fill="#2e7d32"/>
+<circle cx="1475" cy="630" r="6" fill="#222"/>
+<rect x="1464" y="440" width="22" height="46" rx="3" fill="#fff" stroke="#334" stroke-width="2"/>
+<rect x="1464" y="570" width="22" height="46" rx="3" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="1496" y="468" text-anchor="start" font-size="14" fill="#223" font-weight="700">100 kΩ</text>
+<text x="1454" y="598" text-anchor="end" font-size="14" fill="#223" font-weight="700">100 kΩ</text>
+<line x1="1543" y1="567" x2="1577" y2="567" stroke="#334" stroke-width="4"/><line x1="1543" y1="579" x2="1577" y2="579" stroke="#334" stroke-width="4"/>
+<text x="1586" y="570" text-anchor="start" font-size="14" fill="#223" font-weight="700">10 nF to 1 µF</text>
+<text x="1586" y="588" text-anchor="start" font-size="14" fill="#223" font-weight="400">or leave it out</text>
+<path d="M1455 652 H1495 M1462 660 H1488 M1469 668 H1481" stroke="#222" stroke-width="4"/>
+<text x="1475" y="690" text-anchor="middle" font-size="14" fill="#223" font-weight="700">GND</text>
+<text x="1420" y="740" text-anchor="start" font-size="14" fill="#223" font-weight="700">Battery level measurement</text>
+<text x="1420" y="760" text-anchor="start" font-size="14" fill="#223" font-weight="400">optional; shown in the PC tool</text>
+<circle cx="700" cy="830" r="6" fill="#fff" stroke="#334" stroke-width="2"/>
+<text x="700" y="816" text-anchor="middle" font-size="15" font-weight="600">GPIO0</text>
+<rect x="40" y="900" width="1620" height="236" rx="10" fill="#fffbe6" stroke="#c9a400" stroke-width="2"/>
+<text x="60" y="928" text-anchor="start" font-size="15.5" fill="#223" font-weight="400">1.  CAN termination: machine off, measure between CAN H and CAN L. About 60 Ω: remove the 120 Ω resistor from the SN65HVD230 module.</text>
+<text x="60" y="955" text-anchor="start" font-size="15.5" fill="#223" font-weight="400">2.  Turn the on/off switch OFF before you plug the USB cable into the ESP32. The battery also supplies 5 V.</text>
+<text x="60" y="982" text-anchor="start" font-size="15.5" fill="#223" font-weight="400">3.  Never connect 5 V to the SN65HVD230, the microSD module or any GPIO pin. They are 3.3 V only.</text>
+<text x="60" y="1009" text-anchor="start" font-size="15.5" fill="#223" font-weight="400">4.  All GND points are connected together, including the machine ground.</text>
+<text x="60" y="1036" text-anchor="start" font-size="15.5" fill="#223" font-weight="400">5.  Before you connect the ESP32, switch OFF and set both modules with a multimeter: LM2596HV OUT+ to OUT- = 5.2 V, HW-357 VOUT+ to VOUT- = 4.7 V. A new HW-357 gives about 9 V.</text>
+<text x="60" y="1063" text-anchor="start" font-size="15.5" fill="#223" font-weight="400">6.  The LM2596HV voltage must be the higher one. Then the machine supplies the ESP32, and the battery takes over when the machine is off.</text>
+<text x="60" y="1090" text-anchor="start" font-size="15.5" fill="#223" font-weight="400">7.  The chip must be marked LM2596HV and its input capacitor 63 V or more. A normal LM2596 (40 V) can be destroyed on a 24 V machine.</text>
+<text x="60" y="1117" text-anchor="start" font-size="15.5" fill="#223" font-weight="400">8.  Check + and - before you insert the battery. Use only an 18650 with its own protection circuit. Charge it only between 0 and 45 °C.</text>
+</svg>
