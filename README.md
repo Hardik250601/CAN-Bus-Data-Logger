@@ -1,4 +1,4 @@
-# PCAN Trace Recorder
+# CAN Bus Data Logger
 
 A Windows tool to watch, record and analyse CAN bus messages. It works with a PCAN USB dongle from
 PEAK-System, or without a cable through a small ESP32 logger that you can build yourself.
@@ -43,7 +43,7 @@ Opening and analysing recorded traces works without a data logger.
 
 ## Download
 
-Get `PCAN.Trace.Recorder.exe` from the
+Get `CAN.Bus.Data.Logger.exe` from the
 [Releases](https://github.com/Hardik250601/PCAN-Trace-Recorder/releases) page and double-click it.
 Python is not needed. Windows may show a warning, because the file is not signed.
 
@@ -55,7 +55,7 @@ Install the two packages once:
 python -m pip install python-can==4.6.1 cantools==46.0.0
 ```
 
-Then double-click **Run PCAN Trace Recorder.bat**.
+Then double-click **Run CAN Bus Data Logger.bat**.
 
 ### Build a single .exe file
 
@@ -65,7 +65,7 @@ The `.exe` also runs on PCs without Python:
 powershell -ExecutionPolicy Bypass -File build_exe.ps1
 ```
 
-The result is `dist\PCAN Trace Recorder.exe`.
+The result is `dist\CAN Bus Data Logger.exe`.
 
 ## Record a trace
 

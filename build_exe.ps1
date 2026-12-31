@@ -1,4 +1,4 @@
-# Builds dist\PCAN Trace Recorder.exe. Run it again after every change of the app.
+# Builds dist\CAN Bus Data Logger.exe. Run it again after every change of the app.
 # The build tools go into build\venv; the folder build can be deleted at any time.
 $ErrorActionPreference = 'Stop'
 Set-Location $PSScriptRoot
@@ -12,5 +12,5 @@ function Invoke-Step {
 if (-not (Test-Path $python)) { Invoke-Step python -m venv build\venv }
 Invoke-Step $python -m pip install --quiet --disable-pip-version-check python-can==4.6.1 cantools==46.0.0 pyinstaller==6.22.3
 # python-can loads the PCAN driver module by name, so PyInstaller must be told about it.
-Invoke-Step $python -m PyInstaller --noconfirm --log-level WARN --onefile --windowed --name 'PCAN Trace Recorder' --icon ..\app.ico --specpath build --workpath build\work --hidden-import can.interfaces.pcan can_recorder.py
-Get-Item 'dist\PCAN Trace Recorder.exe' | Select-Object Name, Length
+Invoke-Step $python -m PyInstaller --noconfirm --log-level WARN --onefile --windowed --name 'CAN Bus Data Logger' --icon ..\app.ico --specpath build --workpath build\work --hidden-import can.interfaces.pcan can_recorder.py
+Get-Item 'dist\CAN Bus Data Logger.exe' | Select-Object Name, Length
