@@ -6,6 +6,12 @@ PEAK-System, or without a cable through a small ESP32 logger that you can build 
 Load your `.sym` file, and the tool shows readable values such as engine speed or operating hours
 instead of raw bytes. Recordings are saved as `.trc` files, which PCAN-Explorer uses too.
 
+![Graph with three signals, example data](images/graph.png)
+
+![Live values, example data](images/values.png)
+
+*The pictures show invented example data.*
+
 ## What it can do
 
 | Function | Description |
@@ -30,12 +36,18 @@ The tabs show the same data in different ways:
 ## Requirements
 
 - Windows 10 or 11
-- For a PCAN dongle: the PCAN driver from [PEAK-System](https://www.peak-system.com)
+- CAN bus data logger
 - Python 3 with `python-can` and `cantools`, unless you use the `.exe`
 
-Opening and analysing recorded traces works without a dongle and without the driver.
+Opening and analysing recorded traces works without a data logger.
 
-## Start the tool
+## Download
+
+Get `PCAN.Trace.Recorder.exe` from the
+[Releases](https://github.com/Hardik250601/PCAN-Trace-Recorder/releases) page and double-click it.
+Python is not needed. Windows may show a warning, because the file is not signed.
+
+## Start the tool with Python
 
 Install the two packages once:
 
